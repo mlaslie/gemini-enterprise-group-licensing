@@ -1,0 +1,6 @@
+# Google Groups for Gemini Enterprise License Sync
+# Add one group email per line
+# Comments (lines starting with #) and blank lines are ignored
+
+group1@yourdomain.com
+group2@yourdomain.com

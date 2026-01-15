@@ -1,0 +1,4 @@
+# Gemini Enterprise Configuration
+GEMINI_PROJECT_ID=your-project-id
+GEMINI_PROJECT_NUMBER=your-project-number
+GEMINI_SUBSCRIPTION_ID=your-subscription-id
